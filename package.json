@@ -1,0 +1,42 @@
+{
+  "name": "pi-media-lens",
+  "version": "0.1.0",
+  "description": "Provider-agnostic local video & audio analyzer for Pi Coding Agent using ffmpeg/ffprobe — timestamped keyframes, audio-visual event sync timelines, @file prompt hook, and optional transcription.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "video",
+    "audio",
+    "ffmpeg",
+    "multimodal",
+    "webm",
+    "timeline"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/extension.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}

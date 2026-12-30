@@ -1,0 +1,12 @@
+node_modules/
+*.tgz
+*.webm
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+.DS_Store
+coverage/
+tmp/
