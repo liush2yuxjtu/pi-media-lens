@@ -1,0 +1,422 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <!-- Background gradients -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="55%" stop-color="#0D111C"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <radialGradient id="glowMagenta" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 80) rotate(25) scale(520 300)">
+      <stop offset="0%" stop-color="#C026D3" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#C026D3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 560) rotate(-20) scale(540 280)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(452 462) scale(240 120)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brand badge gradient -->
+    <linearGradient id="brandBadge" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D946EF"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+
+    <!-- Audio onset bar gradient -->
+    <linearGradient id="audioBarGrad" x1="377" y1="436" x2="527" y2="482" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Verdict banner gradient -->
+    <linearGradient id="verdictGrad" x1="68" y1="504" x2="1212" y2="546" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#291D0A"/>
+      <stop offset="48%" stop-color="#181D29"/>
+      <stop offset="100%" stop-color="#0B261E"/>
+    </linearGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.28"/>
+    </pattern>
+
+    <!-- Frame shadow -->
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+  <rect width="1280" height="640" fill="url(#dotGrid)"/>
+  <rect width="1280" height="640" fill="url(#glowMagenta)"/>
+  <rect width="1280" height="640" fill="url(#glowEmerald)"/>
+
+  <!-- Subtle outer frame -->
+  <rect x="16" y="16" width="1248" height="608" rx="20" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- ================= HEADER ================= -->
+  <g transform="translate(44, 38)">
+    <!-- Brand Icon matching assets/icon.svg palette -->
+    <rect x="0" y="2" width="52" height="52" rx="13" fill="url(#brandBadge)"/>
+    <!-- Lens + Play glyph -->
+    <circle cx="26" cy="28" r="15" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-opacity="0.95"/>
+    <circle cx="26" cy="28" r="20" stroke="#F5D0FE" stroke-width="1.2" stroke-dasharray="4 4" fill="none" stroke-opacity="0.55"/>
+    <polygon points="22.5,21.5 33.5,28 22.5,34.5" fill="#FFFFFF"/>
+
+    <!-- Title & Subtitle -->
+    <text x="68" y="29" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif" font-size="31" font-weight="750" letter-spacing="-0.6">pi-media-lens</text>
+    <rect x="275" y="7" width="126" height="24" rx="12" fill="#2E1065" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="338" y="23" text-anchor="middle" fill="#E9D5FF" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">PI EXTENSION</text>
+
+    <text x="68" y="53" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="450">Provider-agnostic local video &amp; audio analyzer · timestamped keyframes + audio-onset timelines</text>
+  </g>
+
+  <!-- Right Header: Model Badges + Install Pill -->
+  <g transform="translate(806, 36)">
+    <!-- Row 1: Any model pills -->
+    <rect x="0" y="0" width="76" height="26" rx="13" fill="#131926" stroke="#28354D" stroke-width="1"/>
+    <text x="38" y="17" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600">Claude</text>
+
+    <rect x="84" y="0" width="72" height="26" rx="13" fill="#131926" stroke="#28354D" stroke-width="1"/>
+    <text x="120" y="17" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600">Codex</text>
+
+    <rect x="164" y="0" width="76" height="26" rx="13" fill="#131926" stroke="#28354D" stroke-width="1"/>
+    <text x="202" y="17" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600">Gemini</text>
+
+    <rect x="248" y="0" width="96" height="26" rx="13" fill="#131926" stroke="#28354D" stroke-width="1"/>
+    <text x="296" y="17" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600">Local VLMs</text>
+
+    <rect x="352" y="0" width="78" height="26" rx="13" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="391" y="17" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" font-weight="650">No Lock-In</text>
+
+    <!-- Row 2: Install command (flush right with No Lock-In badge at x=430) -->
+    <rect x="140" y="34" width="290" height="30" rx="8" fill="#0B0F1A" stroke="#3B2554" stroke-width="1.2"/>
+    <text x="156" y="53" fill="#E879F9" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+    <text x="172" y="53" fill="#F8FAFC" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="550">pi install npm:pi-media-lens</text>
+  </g>
+
+  <!-- ================= MAIN STAGE CARD ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="44" y="118" width="1192" height="456" rx="16" fill="#0F1420" stroke="#243047" stroke-width="1.25"/>
+  </g>
+
+  <!-- Terminal / Window Top Bar -->
+  <path d="M44 134 C44 125.163 51.163 118 60 118 H1220 C1228.837 118 1236 125.163 1236 134 V158 H44 V134 Z" fill="#151C2C"/>
+  <line x1="44" y1="158" x2="1236" y2="158" stroke="#243047" stroke-width="1"/>
+  <!-- Window Controls -->
+  <circle cx="68" cy="138" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
+  <circle cx="86" cy="138" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="104" cy="138" r="5.5" fill="#10B981" fill-opacity="0.85"/>
+
+  <!-- Prompt Command inside Top Bar -->
+  <text x="126" y="143" fill="#C084FC" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">pi&gt;</text>
+  <rect x="158" y="126" width="188" height="24" rx="5" fill="#2E1065" fill-opacity="0.7" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="167" y="142" fill="#F0ABFC" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">@playwright-test.webm</text>
+  <text x="358" y="142" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="500">Did the sound fire before or after the UI turned green?</text>
+
+  <!-- Metadata pill right -->
+  <rect x="910" y="126" width="308" height="24" rx="6" fill="#0B101C" stroke="#293548" stroke-width="1"/>
+  <text x="1064" y="142" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5">inspect_media · 3.00s · 1280×720 · VP9/Opus</text>
+
+  <!-- ================= KEYFRAME STRIP SECTION ================= -->
+  <text x="68" y="185" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="650" letter-spacing="0.8">LOCAL FFMPEG KEYFRAME STRIP (4 SAMPLED FRAMES)</text>
+  <text x="1212" y="185" text-anchor="end" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5">Sent as standard Pi image blocks + JSON timeline</text>
+
+  <!-- 4 Keyframe Cards: x = 68, 358, 648, 938 | w = 274 | gap = 16 | y = 198..366 (h = 168) -->
+
+  <!-- FRAME 1: 0.0s -->
+  <g transform="translate(68, 198)">
+    <rect width="274" height="168" rx="11" fill="#141B2B" stroke="#293548" stroke-width="1.2"/>
+    <!-- Simulated Playwright browser viewport -->
+    <rect x="10" y="10" width="254" height="118" rx="7" fill="#1F1218" stroke="#7F1D1D" stroke-width="1"/>
+    <!-- Mini browser top chrome -->
+    <rect x="10" y="10" width="254" height="20" rx="7" fill="#2A1720"/>
+    <rect x="10" y="23" width="254" height="7" fill="#2A1720"/>
+    <circle cx="22" cy="20" r="3" fill="#EF4444" fill-opacity="0.7"/>
+    <circle cx="32" cy="20" r="3" fill="#F59E0B" fill-opacity="0.5"/>
+    <circle cx="42" cy="20" r="3" fill="#64748B" fill-opacity="0.5"/>
+    <rect x="56" y="15" width="110" height="10" rx="3" fill="#160D12"/>
+    <!-- Red Alert / Initial UI content -->
+    <rect x="26" y="42" width="222" height="34" rx="6" fill="#EF4444" fill-opacity="0.22" stroke="#EF4444" stroke-width="1.2"/>
+    <circle cx="42" cy="59" r="5" fill="#EF4444"/>
+    <text x="56" y="63" fill="#FCA5A5" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="650">STATE: PENDING</text>
+    <!-- Fake UI skeleton lines -->
+    <rect x="26" y="88" width="136" height="8" rx="4" fill="#47222C"/>
+    <rect x="26" y="103" width="92" height="8" rx="4" fill="#3B1D26"/>
+    <rect x="182" y="90" width="66" height="22" rx="5" fill="#3F1D28" stroke="#EF4444" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="215" y="105" text-anchor="middle" fill="#FDA4AF" font-family="-apple-system, sans-serif" font-size="10" font-weight="600">Wait...</text>
+
+    <!-- Timestamp Pill -->
+    <rect x="18" y="138" width="52" height="20" rx="5" fill="#0B0F1A" stroke="#334155" stroke-width="1"/>
+    <text x="44" y="152" text-anchor="middle" fill="#F8FAFC" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700">0.0s</text>
+    <text x="80" y="152" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="12">Red UI · Silent baseline</text>
+  </g>
+
+  <!-- FRAME 2: 0.8s (AUDIO ONSET - Amber Highlight) -->
+  <g transform="translate(358, 198)">
+    <rect width="274" height="168" rx="11" fill="#181924" stroke="#F59E0B" stroke-width="1.6"/>
+    <!-- Simulated Playwright browser viewport (Still Red!) -->
+    <rect x="10" y="10" width="254" height="118" rx="7" fill="#1F1218" stroke="#7F1D1D" stroke-width="1"/>
+    <rect x="10" y="10" width="254" height="20" rx="7" fill="#2A1720"/>
+    <rect x="10" y="23" width="254" height="7" fill="#2A1720"/>
+    <circle cx="22" cy="20" r="3" fill="#EF4444" fill-opacity="0.7"/>
+    <circle cx="32" cy="20" r="3" fill="#F59E0B" fill-opacity="0.5"/>
+    <circle cx="42" cy="20" r="3" fill="#64748B" fill-opacity="0.5"/>
+    <rect x="56" y="15" width="110" height="10" rx="3" fill="#160D12"/>
+
+    <!-- Audio Onset Tag inside top-right -->
+    <rect x="150" y="12" width="110" height="16" rx="4" fill="#F59E0B"/>
+    <text x="205" y="23.5" text-anchor="middle" fill="#1C1917" font-family="'SF Mono', Menlo, monospace" font-size="9.5" font-weight="800">AUDIO ONSET</text>
+
+    <!-- Red UI still unchanged -->
+    <rect x="26" y="42" width="222" height="34" rx="6" fill="#EF4444" fill-opacity="0.22" stroke="#EF4444" stroke-width="1.2"/>
+    <circle cx="42" cy="59" r="5" fill="#EF4444"/>
+    <text x="56" y="63" fill="#FCA5A5" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="650">STATE: PENDING</text>
+
+    <!-- Mini acoustic spike overlay badge -->
+    <rect x="26" y="86" width="222" height="30" rx="6" fill="#291D0A" stroke="#F59E0B" stroke-width="1.2"/>
+    <!-- Speaker SVG icon -->
+    <g transform="translate(36, 94)">
+      <path d="M2 5H5L9 1.5V12.5L5 9H2V5Z" fill="#FBBF24"/>
+      <path d="M12 4.2C13.2 5.3 13.2 8.7 12 9.8" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M14.8 2.2C17 4.4 17 9.6 14.8 11.8" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <text x="60" y="105" fill="#FDE68A" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="700">440Hz spike (-12 dB)</text>
+
+    <!-- Timestamp Pill -->
+    <rect x="18" y="138" width="52" height="20" rx="5" fill="#451A03" stroke="#F59E0B" stroke-width="1"/>
+    <text x="44" y="152" text-anchor="middle" fill="#FDE68A" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700">0.8s</text>
+    <text x="80" y="152" fill="#FCD34D" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">Sound fires · UI still Red</text>
+  </g>
+
+  <!-- FRAME 3: 1.5s (UI CHANGE - Emerald Highlight) -->
+  <g transform="translate(648, 198)">
+    <rect width="274" height="168" rx="11" fill="#101E1C" stroke="#10B981" stroke-width="1.6"/>
+    <!-- Simulated Playwright browser viewport (Flipped Green!) -->
+    <rect x="10" y="10" width="254" height="118" rx="7" fill="#0B221B" stroke="#047857" stroke-width="1"/>
+    <rect x="10" y="10" width="254" height="20" rx="7" fill="#0F2E25"/>
+    <rect x="10" y="23" width="254" height="7" fill="#0F2E25"/>
+    <circle cx="22" cy="20" r="3" fill="#64748B" fill-opacity="0.5"/>
+    <circle cx="32" cy="20" r="3" fill="#64748B" fill-opacity="0.5"/>
+    <circle cx="42" cy="20" r="3" fill="#10B981"/>
+    <rect x="56" y="15" width="110" height="10" rx="3" fill="#081A14"/>
+
+    <!-- UI Change Tag inside top-right -->
+    <rect x="164" y="12" width="96" height="16" rx="4" fill="#10B981"/>
+    <text x="212" y="23.5" text-anchor="middle" fill="#052E16" font-family="'SF Mono', Menlo, monospace" font-size="9.5" font-weight="800">UI CHANGE</text>
+
+    <!-- Green Confirmed Banner -->
+    <rect x="26" y="42" width="222" height="34" rx="6" fill="#10B981" fill-opacity="0.24" stroke="#10B981" stroke-width="1.2"/>
+    <circle cx="42" cy="59" r="6" fill="#10B981"/>
+    <path d="M39 59L41.2 61.2L45.3 56.8" stroke="#052E16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="63" fill="#6EE7B7" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700">STATE: CONFIRMED</text>
+
+    <rect x="26" y="88" width="144" height="8" rx="4" fill="#164E3E"/>
+    <rect x="26" y="103" width="102" height="8" rx="4" fill="#113B2F"/>
+    <rect x="182" y="90" width="66" height="22" rx="5" fill="#065F46" stroke="#34D399" stroke-width="1"/>
+    <text x="215" y="105" text-anchor="middle" fill="#A7F3D0" font-family="-apple-system, sans-serif" font-size="10" font-weight="700">Done ✓</text>
+
+    <!-- Timestamp Pill -->
+    <rect x="18" y="138" width="52" height="20" rx="5" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+    <text x="44" y="152" text-anchor="middle" fill="#A7F3D0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700">1.5s</text>
+    <text x="80" y="152" fill="#6EE7B7" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">UI flips Red → Green</text>
+  </g>
+
+  <!-- FRAME 4: 2.2s (Settled Green) -->
+  <g transform="translate(938, 198)">
+    <rect width="274" height="168" rx="11" fill="#141B2B" stroke="#293548" stroke-width="1.2"/>
+    <rect x="10" y="10" width="254" height="118" rx="7" fill="#0B221B" stroke="#065F46" stroke-width="1"/>
+    <rect x="10" y="10" width="254" height="20" rx="7" fill="#0F2E25"/>
+    <rect x="10" y="23" width="254" height="7" fill="#0F2E25"/>
+    <circle cx="22" cy="20" r="3" fill="#64748B" fill-opacity="0.5"/>
+    <circle cx="32" cy="20" r="3" fill="#64748B" fill-opacity="0.5"/>
+    <circle cx="42" cy="20" r="3" fill="#10B981" fill-opacity="0.8"/>
+    <rect x="56" y="15" width="110" height="10" rx="3" fill="#081A14"/>
+
+    <rect x="26" y="42" width="222" height="34" rx="6" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="42" cy="59" r="6" fill="#10B981" fill-opacity="0.85"/>
+    <path d="M39 59L41.2 61.2L45.3 56.8" stroke="#052E16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="63" fill="#A7F3D0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">STATE: CONFIRMED</text>
+
+    <rect x="26" y="88" width="144" height="8" rx="4" fill="#164E3E"/>
+    <rect x="26" y="103" width="118" height="8" rx="4" fill="#113B2F"/>
+    <rect x="182" y="90" width="66" height="22" rx="5" fill="#064E3B" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="215" y="105" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system, sans-serif" font-size="10" font-weight="600">Settled</text>
+
+    <!-- Timestamp Pill -->
+    <rect x="18" y="138" width="52" height="20" rx="5" fill="#0B0F1A" stroke="#334155" stroke-width="1"/>
+    <text x="44" y="152" text-anchor="middle" fill="#F8FAFC" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700">2.2s</text>
+    <text x="80" y="152" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="12">Green UI · Post-change</text>
+  </g>
+
+  <!-- ================= AUDIO-ONSET SYNC TIMELINE ================= -->
+  <rect x="68" y="394" width="1144" height="100" rx="11" fill="#0B0F19" stroke="#232E44" stroke-width="1.2"/>
+  <rect x="68" y="394" width="1144" height="100" rx="11" fill="url(#glowAmber)"/>
+
+  <!-- Vertical alignment guide connectors from keyframe cards down to timeline -->
+  <!-- 0.8s connector (under 0.8s pill x=377 -> timeline 0.8s bar top x=377) -->
+  <line x1="377" y1="366" x2="377" y2="427" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3" stroke-opacity="0.85"/>
+  <circle cx="377" cy="366" r="3.5" fill="#F59E0B"/>
+  <!-- 1.5s connector (under 1.5s pill x=680 -> snaps cleanly to timeline 1.5s dot x=640) -->
+  <path d="M680 366 L680 383 L640 383 L640 422" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3" stroke-opacity="0.85" fill="none"/>
+  <circle cx="680" cy="366" r="3.5" fill="#10B981"/>
+
+  <!-- Timeline header row (cleanly separated from Δ -0.70s callout) -->
+  <text x="84" y="414" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.7">SYNCED AUDIO-ONSET TIMELINE</text>
+
+  <!-- Delta Callout Badge between 0.80s (377) and 1.50s (640) -->
+  <line x1="384" y1="411" x2="633" y2="411" stroke="#38BDF8" stroke-width="1.5"/>
+  <polygon points="384,411 392,407.5 392,414.5" fill="#38BDF8"/>
+  <polygon points="633,411 625,407.5 625,414.5" fill="#38BDF8"/>
+  <rect x="466" y="401" width="84" height="19" rx="4" fill="#0C2338" stroke="#38BDF8" stroke-width="1"/>
+  <text x="508" y="414" text-anchor="middle" fill="#7DD3FC" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="700">Δ -0.70s</text>
+
+  <text x="1196" y="414" text-anchor="end" fill="#64748B" font-family="'SF Mono', Menlo, monospace" font-size="11">ffmpeg silencedetect + RMS · 0.00s–3.00s</text>
+
+  <!-- Track rail (x=76 to 1204, width=1128 => 376px/sec; 0.8s=377, 1.2s=527, 1.5s=640, 2.2s=903) -->
+  <rect x="76" y="426" width="1128" height="42" rx="7" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+
+  <!-- Quiet baseline waveform ticks (0.0s..0.8s) -->
+  <g fill="#334155">
+    <rect x="92" y="445" width="3" height="4" rx="1"/>
+    <rect x="108" y="444" width="3" height="6" rx="1"/>
+    <rect x="124" y="445" width="3" height="4" rx="1"/>
+    <rect x="140" y="444" width="3" height="6" rx="1"/>
+    <rect x="156" y="445" width="3" height="4" rx="1"/>
+    <rect x="172" y="445" width="3" height="4" rx="1"/>
+    <rect x="188" y="444" width="3" height="6" rx="1"/>
+    <rect x="204" y="445" width="3" height="4" rx="1"/>
+    <rect x="220" y="444" width="3" height="6" rx="1"/>
+    <rect x="236" y="445" width="3" height="4" rx="1"/>
+    <rect x="252" y="445" width="3" height="4" rx="1"/>
+    <rect x="268" y="444" width="3" height="6" rx="1"/>
+    <rect x="284" y="445" width="3" height="4" rx="1"/>
+    <rect x="300" y="445" width="3" height="4" rx="1"/>
+    <rect x="316" y="444" width="3" height="6" rx="1"/>
+    <rect x="332" y="445" width="3" height="4" rx="1"/>
+    <rect x="348" y="444" width="3" height="6" rx="1"/>
+    <rect x="364" y="445" width="3" height="4" rx="1"/>
+  </g>
+
+  <!-- Active Audio Onset Interval Bar: 0.80s (x=377) to 1.20s (x=527), width=150 -->
+  <rect x="377" y="427" width="150" height="40" rx="5" fill="url(#audioBarGrad)" stroke="#F59E0B" stroke-width="1.6"/>
+  <!-- Energetic amber waveform inside 0.80s-1.20s -->
+  <g fill="#FBBF24">
+    <rect x="385" y="439" width="4" height="16" rx="2"/>
+    <rect x="394" y="433" width="4" height="28" rx="2"/>
+    <rect x="403" y="431" width="4" height="32" rx="2"/>
+    <rect x="412" y="435" width="4" height="24" rx="2"/>
+    <rect x="421" y="430" width="4" height="34" rx="2"/>
+    <rect x="430" y="433" width="4" height="28" rx="2"/>
+    <rect x="439" y="431" width="4" height="32" rx="2"/>
+    <rect x="448" y="434" width="4" height="26" rx="2"/>
+    <rect x="457" y="430" width="4" height="34" rx="2"/>
+    <rect x="466" y="433" width="4" height="28" rx="2"/>
+    <rect x="475" y="432" width="4" height="30" rx="2"/>
+    <rect x="484" y="435" width="4" height="24" rx="2"/>
+    <rect x="493" y="432" width="4" height="30" rx="2"/>
+    <rect x="502" y="436" width="4" height="22" rx="2"/>
+    <rect x="511" y="439" width="4" height="16" rx="2"/>
+    <rect x="519" y="442" width="4" height="10" rx="2"/>
+  </g>
+
+  <!-- Quiet baseline waveform ticks (1.2s..3.0s) -->
+  <g fill="#334155">
+    <rect x="540" y="445" width="3" height="4" rx="1"/>
+    <rect x="556" y="444" width="3" height="6" rx="1"/>
+    <rect x="572" y="445" width="3" height="4" rx="1"/>
+    <rect x="588" y="445" width="3" height="4" rx="1"/>
+    <rect x="604" y="444" width="3" height="6" rx="1"/>
+    <rect x="620" y="445" width="3" height="4" rx="1"/>
+    <rect x="660" y="445" width="3" height="4" rx="1"/>
+    <rect x="676" y="444" width="3" height="6" rx="1"/>
+    <rect x="692" y="445" width="3" height="4" rx="1"/>
+    <rect x="708" y="444" width="3" height="6" rx="1"/>
+    <rect x="724" y="445" width="3" height="4" rx="1"/>
+    <rect x="740" y="445" width="3" height="4" rx="1"/>
+    <rect x="756" y="444" width="3" height="6" rx="1"/>
+    <rect x="772" y="445" width="3" height="4" rx="1"/>
+    <rect x="788" y="445" width="3" height="4" rx="1"/>
+    <rect x="804" y="444" width="3" height="6" rx="1"/>
+    <rect x="820" y="445" width="3" height="4" rx="1"/>
+    <rect x="836" y="445" width="3" height="4" rx="1"/>
+    <rect x="852" y="444" width="3" height="6" rx="1"/>
+    <rect x="868" y="445" width="3" height="4" rx="1"/>
+    <rect x="884" y="445" width="3" height="4" rx="1"/>
+    <rect x="900" y="444" width="3" height="6" rx="1"/>
+    <rect x="916" y="445" width="3" height="4" rx="1"/>
+    <rect x="932" y="445" width="3" height="4" rx="1"/>
+    <rect x="948" y="444" width="3" height="6" rx="1"/>
+    <rect x="964" y="445" width="3" height="4" rx="1"/>
+    <rect x="980" y="445" width="3" height="4" rx="1"/>
+    <rect x="996" y="444" width="3" height="6" rx="1"/>
+    <rect x="1012" y="445" width="3" height="4" rx="1"/>
+    <rect x="1028" y="445" width="3" height="4" rx="1"/>
+    <rect x="1044" y="444" width="3" height="6" rx="1"/>
+    <rect x="1060" y="445" width="3" height="4" rx="1"/>
+    <rect x="1076" y="445" width="3" height="4" rx="1"/>
+    <rect x="1092" y="444" width="3" height="6" rx="1"/>
+    <rect x="1108" y="445" width="3" height="4" rx="1"/>
+    <rect x="1124" y="445" width="3" height="4" rx="1"/>
+    <rect x="1140" y="444" width="3" height="6" rx="1"/>
+    <rect x="1156" y="445" width="3" height="4" rx="1"/>
+    <rect x="1172" y="445" width="3" height="4" rx="1"/>
+    <rect x="1188" y="444" width="3" height="6" rx="1"/>
+  </g>
+
+  <!-- Vertical Emerald UI Change Marker @ 1.50s (x=640) -->
+  <line x1="640" y1="422" x2="640" y2="472" stroke="#10B981" stroke-width="2.5"/>
+  <circle cx="640" cy="426" r="4.5" fill="#10B981"/>
+  <rect x="650" y="434" width="144" height="26" rx="5" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+  <text x="722" y="451" text-anchor="middle" fill="#A7F3D0" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="700">UI FLIP @ 1.50s</text>
+
+  <!-- Ruler Ticks & Labels -->
+  <g font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600">
+    <text x="84" y="485" fill="#64748B">0.00s</text>
+    <text x="377" y="485" text-anchor="middle" fill="#FBBF24" font-weight="700">0.80s</text>
+    <text x="527" y="485" text-anchor="middle" fill="#F59E0B">1.20s</text>
+    <text x="640" y="485" text-anchor="middle" fill="#34D399" font-weight="700">1.50s</text>
+    <text x="903" y="485" text-anchor="middle" fill="#64748B">2.20s</text>
+    <text x="1196" y="485" text-anchor="end" fill="#64748B">3.00s</text>
+  </g>
+
+  <!-- ================= VERDICT CALLOUT BAR ================= -->
+  <rect x="68" y="506" width="1144" height="50" rx="10" fill="url(#verdictGrad)" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Left: Speaker vector icon + exact audio-vs-UI onset label -->
+  <g transform="translate(88, 521)">
+    <rect x="-4" y="-4" width="28" height="28" rx="6" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+    <path d="M2 7.5H5.5L10.5 3V17L5.5 12.5H2V7.5Z" fill="#FBBF24"/>
+    <path d="M13.5 6.3C15.1 7.8 15.1 12.2 13.5 13.7" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M16.8 3.8C19.6 6.6 19.6 13.4 16.8 16.2" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <text x="128" y="537" fill="#FDE68A" font-family="'SF Mono', Menlo, monospace" font-size="16" font-weight="750">0.80s–1.20s</text>
+  <rect x="256" y="519" width="84" height="24" rx="6" fill="#F59E0B"/>
+  <text x="298" y="535.5" text-anchor="middle" fill="#1C1917" font-family="'SF Mono', Menlo, monospace" font-size="13" font-weight="800">BEFORE</text>
+  <text x="352" y="537" fill="#A7F3D0" font-family="'SF Mono', Menlo, monospace" font-size="16" font-weight="750">1.50s UI change</text>
+
+  <!-- Right: Verified Verdict Pill -->
+  <rect x="780" y="517" width="414" height="28" rx="7" fill="#064E3B" fill-opacity="0.65" stroke="#10B981" stroke-opacity="0.7" stroke-width="1"/>
+  <circle cx="798" cy="531" r="5" fill="#10B981"/>
+  <text x="812" y="535.5" fill="#D1FAE5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="600">Agent verified: sound preceded UI flip by 700ms</text>
+
+  <!-- ================= FOOTER ================= -->
+  <g transform="translate(44, 602)">
+    <text x="0" y="0" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="12.5">
+      <tspan fill="#E879F9">@clip.webm</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#CBD5E1">inspect_media</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#CBD5E1">/media-lens</tspan>
+    </text>
+
+    <text x="600" y="0" text-anchor="middle" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12.5">Local ffmpeg / ffprobe · Zero runtime npm deps · Optional local Whisper</text>
+
+    <text x="1192" y="0" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="12.5">github.com/liush2yuxjtu/pi-media-lens</text>
+  </g>
+</svg>

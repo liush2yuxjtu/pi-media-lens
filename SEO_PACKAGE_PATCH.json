@@ -1,0 +1,46 @@
+{
+  "description": "Let ANY Pi Coding Agent model (Claude, Codex, Gemini, local VLMs) inspect local .webm, .mp4, and .m4a files via ffmpeg timestamped keyframes and audio-onset timelines.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "ffmpeg",
+    "ffprobe",
+    "video",
+    "audio",
+    "webm",
+    "mp4",
+    "playwright",
+    "multimodal",
+    "keyframes",
+    "audio-sync",
+    "timeline",
+    "claude",
+    "codex",
+    "local-vlm",
+    "whisper"
+  ],
+  "homepage": "https://github.com/liush2yuxjtu/pi-media-lens#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liush2yuxjtu/pi-media-lens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liush2yuxjtu/pi-media-lens/issues"
+  },
+  "files": [
+    "src",
+    "assets",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/extension.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/liush2yuxjtu/pi-media-lens/main/assets/preview.png"
+  }
+}
